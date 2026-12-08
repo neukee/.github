@@ -24,6 +24,7 @@ a careful reviewer would, and tells you what breaks <b>before</b> you upgrade No
 
 ### 🐾 [neukee/neukee](https://github.com/neukee/neukee): the upgrade scanner
 
+Repeatable, sourced, local-first evidence about what may break in a real upgrade and whether observed behavior changed
 Point it at a repository and a target version. It is being built to check your code and configuration against the **official release notes** for that version, and to point at the exact lines that will break.
 
 | Built to find | For example |
